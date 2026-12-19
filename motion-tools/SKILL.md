@@ -1,11 +1,11 @@
 ---
 name: motion-tools
-description: "做动效/讲解/产品拆解视频选工具时调用：20个开源动效工具大白话索引，谁干什么、链接在哪、咱已有还是缺口。Use when choosing a tool for motion graphics, explainer video, 3D product reveal, beat-synced cuts or timed captions."
+description: "做动效/讲解/产品拆解视频、网页UI动效选工具时调用：20个开源动效工具加6个UI动效组件库大白话索引，谁干什么、什么时候用、链接在哪、咱已有还是缺口。Use when choosing a tool for motion graphics, explainer video, 3D product reveal, beat-synced cuts, timed captions, or animated web UI components."
 ---
 
-# 动效工具箱（20个，大白话索引）
+# 动效工具箱（20个工具 + 6个UI组件库，大白话索引）
 
-来源：X @iskunzhenbai 动效工具清单帖 https://x.com/iskunzhenbai/status/2133751633297441225
+来源：X @iskunzhenbai 动效工具清单帖 https://x.com/iskunzhenbai/status/2133751633297441225 ；UI组件库帖 https://x.com/iskunzhenbai/status/2134109849575457196
 思路就一句话：不靠文生视频抽卡，让 AI 写代码拍片，每个环节用一个专业工具。
 这份只是索引，不用全装。用到哪个环节，拉哪个。
 
@@ -34,6 +34,16 @@ description: "做动效/讲解/产品拆解视频选工具时调用：20个开�
 - librosa：分析音乐节拍，画面跟着鼓点卡。https://github.com/librosa/librosa
 - WhisperX：识别语音生成带精准时间戳的字幕，每个字第几秒。https://github.com/m-bain/whisperX
 - FFmpeg：拼接、音画合成、格式转换、导出成片。https://github.com/FFmpeg/FFmpeg
+
+## 网页UI动效组件库（6个，2026-12-20并入）
+直接让 AI 从零写界面容易模板化、没审美参照；先来这里挑现成组件、参考版式，再改成自己的。都是复制粘贴式，用哪个拿哪个，不整库装。免费和付费件混着的，用前看清授权。
+- React Bits：免费的 React 动效组件，文字动画、动态背景、光标特效这类花活多。什么时候用：落地页首屏、标题字效、背景太素想加点动静时先来这挑。https://reactbits.dev
+- Aceternity UI：200多个可复制的 React + Tailwind + Motion 组件、整块版式和落地页模板，走高级感路线。什么时候用：官网/营销页要一整块好看的版式（首屏、卡片墙、定价区）又不想从零搭时。https://ui.aceternity.com
+- Motion Primitives：开源的动效组件小积木，复制粘贴、好改。什么时候用：界面大体有了，只缺一两个精致小过渡（文字 morph、弹窗、折叠展开）时。https://motion-primitives.com
+- Cult UI：基于 shadcn 的组件、动效区块和整套模板，面向 TypeScript/Next.js 项目复制粘贴。什么时候用：项目本来就是 Next.js + shadcn，要成块的现成版式时。https://cult-ui.com
+- Animate UI：给 Radix UI、Base UI、React Aria 的动效原语，基于 Motion，换个 import 就让 shadcn 组件动起来。什么时候用：已有 shadcn/Radix 组件不想重写、只想给它加上动画时。https://animate-ui.com
+- Libraries.dev：UI 组件库和模型的导航站，汇总各家库。什么时候用：不知道该用哪个库时先来这查、对比，再去对应库里挑组件。https://libraries.dev
+分工：这6个管挑现成组件；liquid-glass-ui 管咱自己的玻璃质感和界面精修数值；motion-prompt-library 管动效叫什么名字。三边不重复。
 
 ## 咱的现状（2026-12-19）
 已有：动效名称库 motion-prompt-library（264个编号，管叫什么）、liquid-glass-ui（网页玻璃质感和滚动动效）、FFmpeg 本机在用、Concat 剪辑。
