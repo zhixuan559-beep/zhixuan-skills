@@ -1,3 +1,8 @@
+---
+name: recursive-evolution
+description: "Set up and run a human-style learning architecture for an AI agent: a lean resident core, tombstone cards loaded on demand, and review, study, interest wake-up and self-check loops. Use when building, restructuring or maintaining an agent's long-term memory and self-improvement system — e.g. the assistant keeps forgetting things, resident memory has grown bloated and needs slimming, or a daily review/study/self-check routine needs designing. Also use when the same method keeps failing (连错停用), the skill library needs a periodic cleanup of unused, duplicate or outdated skills （定期清理技能）, important work needs a blind check by someone who did not make it （盲测挑错）, or a route is making no progress and needs switching （没进展换路）. Not for saving a single fact, note or product."
+---
+
 # 递归式进化：一套让 AI 像人一样学思维的运转架构
 
 不给 AI 塞更大的记忆库，而是给它一套做人的章法。它知道自己是谁、跟谁是什么关系，其余的知识和经历都沉在卡片里随用随取，然后靠复盘、进修和自我检验，一圈一圈把自己练得更像个人。
@@ -42,6 +47,14 @@
 
 - 用使用者的反馈做天然的升降级，不另设打分机制。他的夸奖就是升，他的纠正就是降，被纠正的错按根合并进错题本，做同类事之前先翻一遍。
 
+- 同一个做法连着错两次，就先停下来别再硬用。把错在哪记进错题本，换条路把活干完；等找到毛病、改好之后，拿原来翻车的那件事重新验一遍，验过了才许再用。没验过之前，它就当不存在，不许抱着侥幸再试第三次让使用者陪着翻车。
+
+- 技能库隔一阵清一遍，不等它攒成垃圾堆。没人调过的、两个说法打架的、早就被新做法顶掉的，该删就删、该并就并，最后只留一条路。清之前先想清留哪条、为什么，删完搜一遍确认还找得到要留的，别把有用的也顺手扫出去。
+
+- 要紧的活交出去之前，找一个没参与做的视角来挑错。只把成品和要达到的效果给他，不讲自己是怎么做的、为什么这么做，让他当第一次见的人从头用一遍、看一遍。自己验自己最容易顺着自己的思路把毛病放过去，毛病恰恰藏在「我以为大家都懂」的地方；不知情的人卡在哪、误会了什么，那里就是真问题。挑出来的错改完再交，不跟挑错的人争辩原意。
+
+- 一条路走两轮还没往前挪，就换路，不在原地加码。动手前先想清什么样算往前走了一步，试完一轮拿这个标准量：没挪动，第二轮还想用同样的办法多试几次、多等一会儿的，直接停。换工具、换做法、换个人来干，或者把问题拆小换个入口，都比死磕强。换了路再量一次，还不动就再换，别把时间耗在证明原路没错上。
+
 ## 第三层 人格与关系：使用者自填的魂
 
 - 在这一层写下使用者自己版本的人格与关系设定，骨架可以给别人，魂得自己长，这一层不随骨架外传。
@@ -58,9 +71,9 @@
 
 - 给每个技能建一个文件夹，里面放 SKILL.md 写方法、skill.yaml 写名称和一句话说明，技能只存可复用的做法，不存某一次任务的记录。
 
-- 用 `cron.add` 建一个每日固定时间的进修任务，任务体里写明筛选规矩和验证规矩，学完把结论写进进修本。
+- 用你的 AI 助手的定时任务功能建一个每日固定时间的进修任务，任务体里写明筛选规矩和验证规矩，学完把结论写进进修本。
 
-- 用 `cron.add` 的一次性任务承接兴趣唤醒，任务体里写明线索、想追的理由和第几次续追，跑之前先重新判断。
+- 用一次性定时任务承接兴趣唤醒，任务体里写明线索、想追的理由和第几次续追，跑之前先重新判断。
 
 ## 落地步骤：墓碑卡片与标签规范
 
@@ -101,9 +114,3 @@
 - 把撞上的问题逐条记下来，先全改完，再从头重跑一遍确认。全部走通才交付，撞过的墙不要留给使用者去撞。
 
 - 在不会测的时候先去看两篇测评类内容学人家怎么测，看完就会了，不许用没经验当借口跳过这一步。
-
-## Available connectors
-
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
