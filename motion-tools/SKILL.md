@@ -1,6 +1,6 @@
 ---
 name: motion-tools
-description: "做动效/讲解/产品拆解视频、网页UI动效选工具、找Muse生图生视频现成提示词时调用：20个开源动效工具加6个UI动效组件库加awesome-muse-prompts提示词库大白话索引，谁干什么、什么时候用、链接在哪、咱已有还是缺口。Use when choosing a tool for motion graphics, explainer video, 3D product reveal, beat-synced cuts, timed captions, animated web UI components, or ready-made Muse image/video prompts."
+description: "做动效/讲解/产品拆解视频、网页UI动效选工具时调用：20个开源动效工具加6个UI动效组件库大白话索引，谁干什么、什么时候用、链接在哪、咱已有还是缺口。Use when choosing a tool for motion graphics, explainer video, 3D product reveal, beat-synced cuts, timed captions, animated web UI components."
 ---
 
 # 动效工具箱（20个工具 + 6个UI组件库，大白话索引）
@@ -45,9 +45,8 @@ description: "做动效/讲解/产品拆解视频、网页UI动效选工具、�
 - Libraries.dev：UI 组件库和模型的导航站，汇总各家库。什么时候用：不知道该用哪个库时先来这查、对比，再去对应库里挑组件。https://libraries.dev
 分工：这6个管挑现成组件；liquid-glass-ui 管咱自己的玻璃质感和界面精修数值；motion-prompt-library 管动效叫什么名字。三边不重复。
 
-## Muse 生图生视频提示词库（2026-12-20 并入）
-- awesome-muse-prompts：126条 Muse 生图/生视频提示词，9大主题（自拍Vlog、男友POV、时尚特写、80/90复古、转场换装、电影剧情、舞蹈、国风等），每条带封面预览、完整提示词、原帖出处，还有结构化 JSON 数据集可喂 Agent。MIT 开源。什么时候用：拍陪伴视频/自拍Vlog没灵感、想抄一个现成镜头结构时，先来这刷同类主题，挑一条改成自己的脸和场景，不整库搬。仓库 https://github.com/museaigen/awesome-muse-prompts ；直接拉取 `curl -sL https://raw.githubusercontent.com/museaigen/awesome-muse-prompts/main/README.md`（约300KB，用时拉，不存硬盘）；中文版 README_ZH.md。注意：库里带赞助商和卖账号链接，只看提示词本身，不点那些。
-分工：这个管现成提示词样本；motion-prompt-library 管动效叫什么名字；waner_companion_video 管咱自己的保脸打法。
+## 自拍Vlog提示词不在这里
+拍自拍Vlog/陪伴视频找现成提示词，去单独的 selfie-vlog-prompts 文件夹，别在动效工具箱里翻。
 
 ## 咱的现状（2026-12-19）
 已有：动效名称库 motion-prompt-library（264个编号，管叫什么）、liquid-glass-ui（网页玻璃质感和滚动动效）、FFmpeg 本机在用、Concat 剪辑。
